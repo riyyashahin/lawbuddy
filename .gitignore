@@ -1,36 +1,23 @@
 # Python
-__pycache__/
-*.py[cod]
-*.egg
-*.egg-info/
-dist/
-build/
-
-# Environment
-.env
 .venv/
 venv/
-ENV/
-env
+__pycache__/
+*.pyc
 
-# Streamlit secrets
-.streamlit/secrets.toml
+# Secrets
+.env
+.env.*
+!.env.example
 
-# macOS system files
+# Local models and generated indexes
+models/
+faiss_index/
+*.faiss
+*.pkl
+
+# Private documents
+documents/*.pdf
+
+# OS files
 .DS_Store
-
-# Jupyter (if any)
-.ipynb_checkpoints/
-
-# VSCode
-.vscode/
-
-# Log files
-*.log
-
-# Byte-compiled files
-*.pyo
-*.pyd
-
-# Virtualenv files
-pip-log.txt
+.streamlit/secrets.toml

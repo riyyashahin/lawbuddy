@@ -9,3 +9,4 @@ InstructorEmbedding
 sentence_transformers
 langchain-community
 tiktoken
+langchain-openai
